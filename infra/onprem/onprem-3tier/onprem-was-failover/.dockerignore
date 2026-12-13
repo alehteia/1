@@ -1,0 +1,6 @@
+.env
+.env.example
+.secrets/
+**/__pycache__/
+**/*.pyc
+changes.diff
